@@ -2,6 +2,8 @@
 
 **ARC Prize 2026 · 银牌 · 第 192 名 / 4,923 支队伍（前 3.9%）**
 
+[银牌证书图片](docs/kaggle-silver-certificate.png)
+
 我们在 Duck/TAAF 的 Python 工具式智能体上加入了三项改动，让模型能识别动作的动画反馈、复用经真实观测验证的代码，并在动作预测失配时停下来重新规划。这里收录最终计分版本 ARC3 V2 F1 的 [Notebook](submission.ipynb)。[Kaggle 证书](https://www.kaggle.com/certification/competitions/iehaoyi/arc-prize-2026-arc-agi-3) · [比赛榜单](https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-3/leaderboard)
 
 Silver medal solution for ARC Prize 2026 (ARC-AGI-3), ranked 192nd of 4,923 teams. The submission extends the Duck/TAAF agent with animation-aware action handling, observation-backed Python helpers, and optional action predictions checked by the host.
