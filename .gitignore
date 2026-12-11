@@ -1,0 +1,11 @@
+.ipynb_checkpoints/
+__pycache__/
+.env
+.env.*
+/inputs/
+/outputs/
+/working/
+*.safetensors
+*.whl
+*.pkl
+*.parquet
